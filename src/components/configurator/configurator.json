@@ -1,0 +1,208 @@
+{
+  "$comment": "Placeholder data. Titles extracted from commit 5534187 (app/partition-operable + app/partition-glass), Operable+Glass merged, no descriptions. See docs/vercel-projects.md",
+  "sections": [
+    {
+      "id": "storage_condition",
+      "title": "Storage Condition",
+      "type": "single",
+      "options": [
+        { "id": "wall_to_wall", "title": "Wall to Wall" },
+        { "id": "pocket_inside", "title": "Pocket Inside Room" },
+        { "id": "pocket_inside_door", "title": "Pocket Inside Room - Include Pocket Door" },
+        { "id": "pocket_outside", "title": "Pocket Outside Room" },
+        { "id": "pocket_outside_door", "title": "Pocket Outside Room - Include Pocket Door" }
+      ]
+    },
+    {
+      "id": "durability",
+      "title": "Durability",
+      "type": "single",
+      "options": [
+        { "id": "highest", "title": "Highest Durability" },
+        { "id": "high", "title": "High Durability" },
+        { "id": "standard", "title": "Standard Durability" }
+      ]
+    },
+    {
+      "id": "stc",
+      "title": "STC",
+      "type": "single",
+      "options": [
+        { "id": "stc_56", "title": "56" },
+        { "id": "stc_54", "title": "54" },
+        { "id": "stc_52", "title": "52" },
+        { "id": "stc_50", "title": "50" },
+        { "id": "stc_47", "title": "47" },
+        { "id": "stc_41", "title": "41" }
+      ]
+    },
+    {
+      "id": "closure",
+      "title": "Closure",
+      "type": "single",
+      "options": [
+        { "id": "expandable", "title": "Expandable Closure" },
+        { "id": "hinged", "title": "Hinged Closure" },
+        { "id": "pivot", "title": "Pivot Closure" },
+        { "id": "sliding", "title": "Sliding Closure" }
+      ]
+    },
+    {
+      "id": "rail_system",
+      "title": "Rail System",
+      "type": "single",
+      "options": [
+        { "id": "surface_rails", "title": "Surface Rails" },
+        { "id": "patch_fittings", "title": "Patch Fittings" }
+      ]
+    },
+    {
+      "id": "egress",
+      "title": "Egress",
+      "type": "single",
+      "options": [
+        { "id": "no_egress", "title": "No Egress" },
+        { "id": "breakaway", "title": "Breakaway" },
+        { "id": "swing_door", "title": "Swing Door" }
+      ]
+    },
+    {
+      "id": "model",
+      "title": "Model",
+      "type": "single",
+      "options": [
+        { "id": "acousti_clear", "title": "Acousti-Clear" },
+        { "id": "hsw_glass_wall", "title": "HSW Glass Wall" }
+      ]
+    },
+    {
+      "id": "track",
+      "title": "Track",
+      "type": "single",
+      "options": [
+        { "id": "track_17", "title": "#17 Modernfold Track" },
+        { "id": "track_14", "title": "#14 Heavy Duty Track" },
+        { "id": "standard_track", "title": "Standard Track" },
+        { "id": "heavy_duty_track", "title": "Heavy Duty Track" }
+      ]
+    },
+    {
+      "id": "bottom_seal",
+      "title": "Bottom Seal",
+      "type": "single",
+      "options": [
+        { "id": "sureset_automatic", "title": "SureSet™ Automatic" },
+        { "id": "sureset_manual", "title": "SureSet™ Manual" }
+      ]
+    },
+    {
+      "id": "glass_type",
+      "title": "Glass Type",
+      "type": "single",
+      "options": [
+        { "id": "clear", "title": "Clear Glass" },
+        { "id": "frosted", "title": "Frosted Glass" },
+        { "id": "custom", "title": "Custom Glass" }
+      ]
+    },
+    {
+      "id": "finish",
+      "title": "Finish",
+      "type": "single",
+      "options": [
+        { "id": "tba", "title": "To Be Advised" },
+        { "id": "lotus", "title": "Lotus" },
+        { "id": "adrift", "title": "Adrift" },
+        { "id": "reed_arani", "title": "Reed (Arani)" },
+        { "id": "sandalwood", "title": "Sandalwood" },
+        { "id": "veranda", "title": "Veranda" },
+        { "id": "slate", "title": "Slate" },
+        { "id": "pumila_grass", "title": "Pumila Grass" },
+        { "id": "oats", "title": "Oats" },
+        { "id": "prairie", "title": "Prairie" },
+        { "id": "reed_lennon", "title": "Reed (Lennon)" },
+        { "id": "red_oat", "title": "Red Oat" },
+        { "id": "feather_grass", "title": "Feather Grass" },
+        { "id": "canvas", "title": "Canvas" },
+        { "id": "bobbin_weave", "title": "Bobbin Weave" },
+        { "id": "threads", "title": "Threads" },
+        { "id": "common_thread", "title": "Common Thread" },
+        { "id": "quill", "title": "Quill" },
+        { "id": "lustre", "title": "Lustre" },
+        { "id": "white", "title": "White" },
+        { "id": "silver_dust", "title": "Silver Dust" },
+        { "id": "cirrus", "title": "Cirrus" },
+        { "id": "camel_down", "title": "Camel Down" },
+        { "id": "cimmerin", "title": "Cimmerin" },
+        { "id": "carbon", "title": "Carbon" },
+        { "id": "arctic", "title": "Arctic" },
+        { "id": "serenity", "title": "Serenity" },
+        { "id": "grey_pearl", "title": "Grey Pearl" },
+        { "id": "willet", "title": "Willet" },
+        { "id": "windrift", "title": "Windrift" },
+        { "id": "hemp", "title": "Hemp" },
+        { "id": "b_white", "title": "B. White" },
+        { "id": "eggshell", "title": "Eggshell" },
+        { "id": "frost_taupe", "title": "Frost Taupe" },
+        { "id": "aspen", "title": "Aspen" },
+        { "id": "denver", "title": "Denver" },
+        { "id": "black", "title": "Black" },
+        { "id": "black_anodized", "title": "Black Anodized" },
+        { "id": "clear_anodized", "title": "Clear Anodized" },
+        { "id": "dark_bronze_anodized", "title": "Dark Bronze Anodized" },
+        { "id": "polished_brass", "title": "Polished Brass" },
+        { "id": "polished_stainless_steel", "title": "Polished Stainless Steel" },
+        { "id": "ral_gloss", "title": "RAL \"Classic\" Powder Coat (Gloss Finish)" },
+        { "id": "ral_satin", "title": "RAL \"Classic\" Powder Coat (Satin Finish)" },
+        { "id": "satin_brass", "title": "Satin Brass" },
+        { "id": "satin_stainless_anodized", "title": "Satin Stainless Anodized" }
+      ]
+    },
+    {
+      "id": "hinge",
+      "title": "Hinge",
+      "type": "single",
+      "options": [
+        { "id": "standard_hinge", "title": "Standard Hinge" },
+        { "id": "soss_invisible", "title": "SOSS Invisible" }
+      ]
+    },
+    {
+      "id": "trim_color",
+      "title": "Trim Color",
+      "type": "single",
+      "options": [
+        { "id": "clear_anodized", "title": "Clear Anodized" },
+        { "id": "bronze", "title": "Bronze" },
+        { "id": "black", "title": "Black" },
+        { "id": "white", "title": "White" },
+        { "id": "custom", "title": "Custom" }
+      ]
+    },
+    {
+      "id": "options",
+      "title": "Options",
+      "type": "multi",
+      "options": [
+        { "id": "passdoor", "title": "Passdoor" },
+        { "id": "worksurface_marker_board", "title": "Worksurface - Marker Board" },
+        { "id": "worksurface_tack_board", "title": "Worksurface - Tack Board" }
+      ]
+    },
+    {
+      "id": "project_info",
+      "title": "Project Info",
+      "type": "fields",
+      "fields": [
+        { "id": "project_name", "title": "Project Name" },
+        { "id": "city", "title": "City" },
+        { "id": "state", "title": "State" },
+        { "id": "zip", "title": "ZIP" },
+        { "id": "architect", "title": "Architect" },
+        { "id": "contact_person", "title": "Contact Person" },
+        { "id": "email", "title": "Email" },
+        { "id": "phone", "title": "Phone" }
+      ]
+    }
+  ]
+}

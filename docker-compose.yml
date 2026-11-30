@@ -1,0 +1,13 @@
+services:
+  web:
+    build:
+      context: .
+      args:
+        # Docker Compose lee automáticamente el archivo .env de esta carpeta
+        VITE_E3DS_IFRAME_URL: ${VITE_E3DS_IFRAME_URL:-}
+        VITE_NATIVE_IFRAME_URL: ${VITE_NATIVE_IFRAME_URL:-}
+        USE_E3DS_WEBSDK: ${USE_E3DS_WEBSDK:-true}
+    image: mfd001-web
+    ports:
+      - "8080:80"
+    restart: unless-stopped
